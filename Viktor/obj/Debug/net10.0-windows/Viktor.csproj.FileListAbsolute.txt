@@ -1,0 +1,17 @@
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\bin\Debug\net10.0-windows\Viktor.exe
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\bin\Debug\net10.0-windows\Viktor.deps.json
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\bin\Debug\net10.0-windows\Viktor.runtimeconfig.json
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\bin\Debug\net10.0-windows\Viktor.dll
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\bin\Debug\net10.0-windows\Viktor.pdb
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.Form1.resources
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.csproj.GenerateResource.cache
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.AssemblyInfoInputs.cache
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.AssemblyInfo.cs
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.csproj.CoreCompileInputs.cache
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.dll
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\refint\Viktor.dll
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.pdb
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.genruntimeconfig.cache
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\ref\Viktor.dll
+C:\Users\Jole\Documents\Viktor\Viktor\Viktor\obj\Debug\net10.0-windows\Viktor.Properties.Resources.resources
